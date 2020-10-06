@@ -6,5 +6,5 @@ In starting the Vindication project, I knew that before I began, I should famili
 ## Entry 2: Map Rough Draft: 10/6/2020
 After I figured out what I wanted to accomplish I started to draft up the first design of the map. I wanted to use an octagon as a base and have an obelisk at the center. So I made a bunch of the map into a network of octagons. A large amount of the cover in the map would be the pillars that held up the ceiling on both the top and bottom floors. To mix things up, I also wanted to have an element of lava on the map to give it more of a foreboding theme. As a result, I made the first draft of the map, with a total of sixteen pillars and eight staircases, one for four sides of the octagon and four for the player spawn areas. 
 
-![Vindication_First_Draft](Map first Draft.png)
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Map%20first%20Draft.png)
  

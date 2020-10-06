@@ -1,0 +1,6 @@
+# Process Journal 
+
+## Entry 1: Formulation of Ideas and What I Want To Accomplish: 10/6/2020
+In starting the Vindication project, I knew that before I began, I should familiarize myself with Quake and how the player is able to move within it. I figured that considering I had played the modern incarnation of Doom, in both Doom 2016, and Doom: Eternal (2020), that I would be prepared for the speed at which the player would be able to move. I was half right. While yes, the player could move fast in both aforementioned titles, Quake was a different animal entirely. I could move incredibly quickly in relation to the enemies of the level and to previous games that I had played. What I knew then, was that the map needed to support this fast movement speed. Not necessarily making it a large map, but by making movement and elevation changes a central theme. Verticality, and a circular flow, I felt would do the best to utilize both of these features. As for color palette, I wasn't entirely sure, until I checked out Trenchbroom's texture library. Trench broom had a large variety of stones and fires, but what drew my eye was the stained glass windows. This, was where I found my inspiration, and I would go and make a sort of gothic cathedral for the map. Albeit with a circular design. 
+
+ 

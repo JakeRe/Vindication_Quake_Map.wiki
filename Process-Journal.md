@@ -3,8 +3,8 @@
 ## Entry 1: Formulation of Ideas and What I Want To Accomplish: 10/6/2020
 In starting the Vindication project, I knew that before I began, I should familiarize myself with Quake and how the player is able to move within it. I figured that considering I had played the modern incarnation of Doom, in both Doom 2016, and Doom: Eternal (2020), that I would be prepared for the speed at which the player would be able to move. I was half right. While yes, the player could move fast in both aforementioned titles, Quake was a different animal entirely. I could move incredibly quickly in relation to the enemies of the level and to previous games that I had played. What I knew then, was that the map needed to support this fast movement speed. Not necessarily making it a large map, but by making movement and elevation changes a central theme. Verticality, and a circular flow, I felt would do the best to utilize both of these features. As for color palette, I wasn't entirely sure, until I checked out Trenchbroom's texture library. Trench broom had a large variety of stones and fires, but what drew my eye was the stained glass windows. This, was where I found my inspiration, and I would go and make a sort of gothic cathedral for the map. Albeit with a circular design. 
 
-##Entry 2: Map Rough Draft: 10/6/2020
+## Entry 2: Map Rough Draft: 10/6/2020
 After I figured out what I wanted to accomplish I started to draft up the first design of the map. I wanted to use an octagon as a base and have an obelisk at the center. So I made a bunch of the map into a network of octagons. A large amount of the cover in the map would be the pillars that held up the ceiling on both the top and bottom floors. To mix things up, I also wanted to have an element of lava on the map to give it more of a foreboding theme. As a result, I made the first draft of the map, with a total of sixteen pillars and eight staircases, one for four sides of the octagon and four for the player spawn areas. 
 
-![Vindication_First_Draft](Map first draft.png)
+![Vindication_First_Draft](Map first Draft.png)
  

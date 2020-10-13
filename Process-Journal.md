@@ -17,3 +17,6 @@ What I noticed after going through a first pass with the graybox is just how ope
 
 ## Entry 5: Grayboxing Completion: 10/13/2020
 After noticing the issue, I decided to leave the map as laid out on the original design plan for the sake of testing, and I have added some nail gun placements just to enhance the longer distance combat that this map offers. The idea of having the power weapon on top of the obelisk still stands, however I will wait to see how people play the map first and foremost before I make any additions.
+
+## Entry 6: Grayboxing Walkthrough: 10/13/2020
+ [![YouTube thumbnail](<iframe width="560" height="315" src="https://www.youtube.com/embed/ok9-vzNBT_U" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>)](https://www.youtube.com/watch?v=ok9-vzNBT_U)

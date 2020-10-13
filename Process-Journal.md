@@ -14,3 +14,6 @@ Today marks the start of the Grayboxing process for Vindication, this aspect of 
 
 ## Entry 4: Grayboxing issues: 10/12/2020
 What I noticed after going through a first pass with the graybox is just how open the map is. Quake has a fast pace playstyle, and as a result a lot of the maps are smaller, tighter and with more enclosed space. Where as Vindication has a ton of longer sightlines. What I am going to do to fix this is change up a bit of the upper level to fit more of an enclosed design like a cathedral balcony. With some windows peering down onto the lower floor in some areas with walkways up top leading to the tip of the obelisk and leading down. 
+
+## Entry 5: Grayboxing Completion: 10/13/2020
+After noticing the issue, I decided to leave the map as laid out on the original design plan for the sake of testing, and I have added some nail gun placements just to enhance the longer distance combat that this map offers. The idea of having the power weapon on top of the obelisk still stands, however I will wait to see how people play the map first and foremost before I make any additions.

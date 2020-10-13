@@ -20,3 +20,4 @@ After noticing the issue, I decided to leave the map as laid out on the original
 
 ## Entry 6: Grayboxing Walkthrough: 10/13/2020
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=ok9-vzNBT_U)](https://youtu.be/ok9-vzNBT_U)
+This is a video showing the graybox of the current version of Vindication. There are a few elements that differentiate it from the previous version, such as the inclusion of four additional spawns on the second level and having four nailguns on the map for players to pick up. There are two that are on the second floor and two on the top floor. 

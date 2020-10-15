@@ -19,9 +19,11 @@ What I noticed after going through a first pass with the graybox is just how ope
 After noticing the issue, I decided to leave the map as laid out on the original design plan for the sake of testing, and I have added some nail gun placements just to enhance the longer distance combat that this map offers. The idea of having the power weapon on top of the obelisk still stands, however I will wait to see how people play the map first and foremost before I make any additions.
 
 ## Entry 6: Grayboxing Walkthrough: 10/13/2020
- [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=tHJ0zyJHzC0)](https://www.youtube.com/watch?v=tHJ0zyJHzC0)
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=-TMqE7jN1cA)](https://youtu.be/-TMqE7jN1cA)
 
 This is a video showing the graybox of the current version of Vindication. There are a few elements that differentiate it from the previous version, such as the inclusion of four additional spawns on the second level and having four nailguns on the map for players to pick up. There are two that are on the second floor and two on the top floor. 
 
 ## Entry 7: Some Adjustments to Graybox: 10/14/2020
 After doing some movement testing with the game, I adjusted a few of the slopes in the game using the clip brush to enhance the flow of the map and making the player not jump to ascend certain inclines. This was because before the player could get stuck on some of the geometry and that could cause some frustration and slow the flow of gameplay.
+
+## Entry 8: Further Graybox Adjustments: 10/15/2020

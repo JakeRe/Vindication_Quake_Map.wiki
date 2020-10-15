@@ -27,3 +27,4 @@ This is a video showing the graybox of the current version of Vindication. There
 After doing some movement testing with the game, I adjusted a few of the slopes in the game using the clip brush to enhance the flow of the map and making the player not jump to ascend certain inclines. This was because before the player could get stuck on some of the geometry and that could cause some frustration and slow the flow of gameplay.
 
 ## Entry 8: Further Graybox Adjustments: 10/15/2020
+There were a couple of issues that I ran into regarding the stairwells in the towers, in which the player struggled to climb up the geometry due to the physics engine. So I added a clip brush to make ascending the map a lot easier. 

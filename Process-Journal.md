@@ -23,5 +23,5 @@ After noticing the issue, I decided to leave the map as laid out on the original
 
 This is a video showing the graybox of the current version of Vindication. There are a few elements that differentiate it from the previous version, such as the inclusion of four additional spawns on the second level and having four nailguns on the map for players to pick up. There are two that are on the second floor and two on the top floor. 
 
-##Entry 7: Some Adjustments to Graybox: 10/14/2020
+## Entry 7: Some Adjustments to Graybox: 10/14/2020
 After doing some movement testing with the game, I adjusted a few of the slopes in the game using the clip brush to enhance the flow of the map and making the player not jump to ascend certain inclines. This was because before the player could get stuck on some of the geometry and that could cause some frustration and slow the flow of gameplay.

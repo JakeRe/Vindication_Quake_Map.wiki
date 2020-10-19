@@ -28,3 +28,6 @@ After doing some movement testing with the game, I adjusted a few of the slopes 
 
 ## Entry 8: Further Graybox Adjustments: 10/15/2020
 There were a couple of issues that I ran into regarding the stairwells in the towers, in which the player struggled to climb up the geometry due to the physics engine. So I added a clip brush to make ascending the map a lot easier. 
+
+## Entry 9: Play Testing: 10/19/2020
+After running a playtest from a match with a few players, I had learned a few important details about the design overall. The first thing being that the items on the map felt as if they were placed at random to a majority of the players. That being the ammo on the lower floor and health on the upper floor. That is one of the more important aspects of the level that need to change, as it was one of the lowest rated scores on the survey that I sent to my testers. Players did find it easy to find others, which is good, however an issue that I have with the map is there are areas that the players would go to that would be death traps later. So, I'm thinking I'll make aspects of them more playable. Potentially adding a teleporter to take them to another part of the map in these sections in the lava. There were also textures that were missing from the playtesting variant when we went to play with it. So I'll need to change those textures accordingly. 

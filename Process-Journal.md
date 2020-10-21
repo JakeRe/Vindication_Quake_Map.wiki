@@ -31,3 +31,11 @@ There were a couple of issues that I ran into regarding the stairwells in the to
 
 ## Entry 9: Play Testing: 10/19/2020
 After running a playtest from a match with a few players, I had learned a few important details about the design overall. The first thing being that the items on the map felt as if they were placed at random to a majority of the players. That being the ammo on the lower floor and health on the upper floor. That is one of the more important aspects of the level that need to change, as it was one of the lowest rated scores on the survey that I sent to my testers. Players did find it easy to find others, which is good, however an issue that I have with the map is there are areas that the players would go to that would be death traps later. So, I'm thinking I'll make aspects of them more playable. Potentially adding a teleporter to take them to another part of the map in these sections in the lava. There were also textures that were missing from the playtesting variant when we went to play with it. So I'll need to change those textures accordingly. 
+
+## Entry 10: Play Testing: 10/21/2020
+These are some data representations of the results of the survey from the play test. From what I had learned from the survey is that the thing that needed to be improved for the most part is the placement of items and the placement of spawns on the battle field. The items being the thing that received the lowest average of all of the other questions. As a result I had added more items and made the rocket launcher in the direct middle of the map guarded by some walls. 
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Data1.png)
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Data2.png)
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Data3.png)
+
+## Entry 11: Level Alterations and Geometry Changes. 

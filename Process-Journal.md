@@ -44,3 +44,12 @@ As a result of the feedback that I had recieved from my play testers, I had alte
 This Before and After is of the Stairwell leading up to the top of the level. 
 ![This is the stairwell before the geometry got refined](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Before.png)
 ![This is after](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/After.png)
+
+This Before and After is of the Central Obelisk
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Before1.png)
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/After1.png)
+
+This Before and After is the Overall Map Top Floor 
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Before2.png)
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/After2.png)
+

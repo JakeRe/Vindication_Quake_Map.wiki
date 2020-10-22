@@ -54,5 +54,6 @@ This Before and After is the Overall Map Top Floor
 ![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/After2.png)
 
 Example of Architecture Changes 
+
 ![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Architecture.png)
 

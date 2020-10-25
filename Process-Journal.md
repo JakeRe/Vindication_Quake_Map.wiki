@@ -57,5 +57,5 @@ Example of Architecture Changes
 
 ![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Architecture.png)
 
-## Entry 12: Second Playtest Session Feedback
+## Entry 12: Second Playtest Session Feedback 10/25/20
 While the new additions to the lay out went over well, there were a few exceptions that stood out to me that I wanted to fix. The first of which is the balancing of the Rocket Launcher. The Rocket Launcher is too easy to acquire for players, and the person who picked it up first was the one who dominated the match until their health was gone. The rocket launcher's knockback too could launch players into the surrounding lava pit. As a result of this from playtesting I am going to change up the weapon from the rocket launcher to the grenade launcher. This could also be a cause of he other issue where another player said that they didn't spawn safely all the time. Which is important to note. I think that changing what the power weapon is on the map could do a lot to help. 

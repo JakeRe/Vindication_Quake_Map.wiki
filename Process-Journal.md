@@ -67,4 +67,7 @@ While the new additions to the lay out went over well, there were a few exceptio
 ## Entry 13: Texturing and Lighting 10/27/20
 The following screen cap is of a textured area that I refer to as "Purgatory" the map is divided into two halves based on the texture of two different pillars. One being red and dark and the other being bright white, these sides are "Heaven" and "Hell" respectfully. The intent here is to create an enviornment that showcases a corruption of an originally saintly temple, hence why the rest of the map uses darker textures, and the brightest light in the map is also where the strongest weapon can be found. The emotion and feeling that I wanted to invoke was that the temple is the last hope against a creeping corruption. However, there's hints in the map that this temple is not saintly, as when the players get into the undercroft of the map they see the blood and skulls that are the foundations of the obelisk, meaning that the map has been this way for a while and things have gotten out of hand. To give the undercroft an ominous feeling, the lights underneath are all a pastel red color, to also give the lava an enhanced glow. 
 
+An example of the Heaven/Hell Dynamic on the upper level
 ![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/TextureWork.png)
+The Contrast of the in engine lighting with the pastel red lights and the lights of the upper level of the temple. 
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Contrast.png)

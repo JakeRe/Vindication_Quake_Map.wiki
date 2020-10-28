@@ -76,3 +76,9 @@ The Contrast of the in engine lighting with the pastel red lights and the lights
 
 ## Entry 14: Texturing and Lighting 2 10/28/20
 What I had changed up with the texturing of the pillars and of the focus temple is small but impactful, the pillars felt a bit bland and didn't quite create the ancient temple feeling that I was going for, so I made them into columns by extending the top and bottoms as well as adding differentiating textures for them. I also altered the texture for the upper level columns to make the hell columns more in line with this choice. The towers also I felt ended too abruptly, so I extended all of them upward and added the sharp archway leading outward. This made these towers feel more distinct on the upper level. Then, I added some more columns in areas outside of the play space, this was done in order to give the map a more believable setting. Because the platform that the upper level is on is supported more from the inner layer, and there is a lot more weight on the upper level away from the columns. So what I did was copy some of the columns and extend them to the lava underneath the platform.
+
+Example of the texture alteration and addition to the pillars. 
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Geo1.png)
+
+Example of the additional pillars on the bottom floor 
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Geo2.png)

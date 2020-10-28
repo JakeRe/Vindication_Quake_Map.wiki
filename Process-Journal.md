@@ -87,4 +87,5 @@ The light highlighting the nailgun
 ![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/LightExample.png)
 
 ## Entry 15: Walkthrough Video 10/28/2020
+
 ![https://youtu.be/F296eh0NisQ](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Screenshot%202020-10-28%20164011.png)

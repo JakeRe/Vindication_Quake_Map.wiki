@@ -82,3 +82,6 @@ Example of the texture alteration and addition to the pillars.
 
 Example of the additional pillars on the bottom floor 
 ![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/Geo2.png)
+
+The light highlighting the nailgun
+![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/LightExample.png)

@@ -85,3 +85,6 @@ Example of the additional pillars on the bottom floor
 
 The light highlighting the nailgun
 ![](https://github.com/JakeRe/Vindication_Quake_Map/blob/main/LightExample.png)
+
+## Entry 15: Walkthrough Video 10/28/2020
+<iframe width="560" height="315" src="https://www.youtube.com/embed/F296eh0NisQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
